@@ -1,0 +1,19 @@
+{
+  "name": "EO Outbound Batu Adventure",
+  "short_name": "Outbound Batu",
+  "description": "Event Organizer Outbound terbaik di Batu Malang. Paket outbound, team building, gathering, dan outing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAF8",
+  "theme_color": "#1B5E20",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "id",
+  "dir": "ltr",
+  "categories": ["business", "entertainment", "travel"]
+}

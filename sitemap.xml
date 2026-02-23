@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Beranda -->
+  <url>
+    <loc>https://eooutboundbatu.com/</loc>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200</image:loc>
+      <image:caption>Event Organizer Outbound Batu Malang - Team Building</image:caption>
+      <image:title>Outbound Team Building di Batu Malang</image:title>
+    </image:image>
+  </url>
+
+  <!-- Tentang Kami -->
+  <url>
+    <loc>https://eooutboundbatu.com/about.html</loc>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1527525443983-6e60c75fff46?w=1200</image:loc>
+      <image:caption>Tim Profesional EO Outbound Batu Adventure</image:caption>
+      <image:title>Tentang EO Outbound Batu Adventure</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog -->
+  <url>
+    <loc>https://eooutboundbatu.com/blog.html</loc>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200</image:loc>
+      <image:caption>Blog Tips Outbound dan Team Building di Batu Malang</image:caption>
+      <image:title>Blog EO Outbound Batu Adventure</image:title>
+    </image:image>
+  </url>
+
+</urlset>
